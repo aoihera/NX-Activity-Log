@@ -1,0 +1,387 @@
+{
+    "adjustPlaytime": {
+        "heading": "プレイ時間を調整する",
+        "picker": {
+            "hour": "時間",
+            "minute": "分",
+            "second": "秒"
+        },
+        "save": "セーブ"
+    },
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "並べ替え: 最初のプレイタイム",
+            "leastLaunched": "並べ替え: 最少起動",
+            "leastPlaytime": "並べ替え: 最小プレイタイム",
+            "mostLaunched": "並べ替え: 最も起動",
+            "mostPlaytime": "並べ替え: ほとんどのプレイタイム",
+            "name": "並べ替え: 名前",
+            "recentlyPlayed": "並べ替え: 最近プレイした"
+        }
+    },
+    "common": {
+        "12H": "$[時間]$[秒]",
+        "activityFor": {
+            "day": "$[m] $[d]$[s]の活動",
+            "dayYear": "$[m] $[d]$[s], $[y]の活動",
+            "month": "$[m] $[y]の活動",
+            "year": "$[y]の活動"
+        },
+        "AM": "AM",
+        "am": "am",
+        "atmosphere": "Atmosphere",
+        "buttonHint": {
+            "back": "戻る",
+            "cancel": "キャンセル",
+            "date": "日付を選択",
+            "exit": "終了",
+            "ok": "OK",
+            "sort": "並び替え",
+            "view": "ビューを変更"
+        },
+        "close": "閉じる",
+        "dateFormat": "$[m] $[d]$[s]",
+        "dateFormatYear": "$[m] $[d]$[s], $[y]",
+        "yearSuffix": "",
+        "dateSuffix": {
+            "nd": "",
+            "rd": "",
+            "st": "",
+            "th": ""
+        },
+        "datePanel": {
+            "headingDate": "日付を表示",
+            "headingMonth": "月を表示",
+            "headingYear": "年を表示",
+            "day": "日",
+            "month": "月",
+            "year": "年"
+        },
+        "default": "システムデフォルト",
+        "delete": "削除",
+        "disabled": "無効",
+        "enabled": "有効",
+        "heading": "$[name]のアクティビティ",
+        "lastPlayed": {
+            "future": "未来にプレイ",
+            "secs": "数秒前に最後にプレイ",
+            "1min": "1分前に最後にプレイ",
+            "mins": "$[m]分前に最後にプレイ",
+            "1hr": "1時間前に最後にプレイ",
+            "hrs": "$[h]時間前に最後にプレイ",
+            "1day": "1日前に最後にプレイ",
+            "days": "$[d]日前に最後にプレイ",
+            "date": "$[m] $[d]$[s]に最後にプレイ",
+            "dateYear": "$[m] $[d]$[s], $[y]に最後にプレイ"
+        },
+        "loading": {
+            "title": "読み込み中...",
+            "done": "読み込み完了！",
+            "failed": "読み込み失敗！",
+            "finish": "仕上げ中...",
+            "init": "初期化中...",
+            "mergeData": "データをマージ中...",
+            "readImport": "インポートされたデータを読み込み中...",
+            "readPDM": "PDMデータを読み込み中..."
+        },
+        "month": {
+            "jan": "1月",
+            "feb": "2月",
+            "mar": "3月",
+            "apr": "4月",
+            "may": "5月",
+            "jun": "6月",
+            "jul": "7月",
+            "aug": "8月",
+            "sep": "9月",
+            "oct": "10月",
+            "nov": "11月",
+            "dec": "12月",
+            "short": {
+                "jan": "1月",
+                "feb": "2月",
+                "mar": "3月",
+                "apr": "4月",
+                "may": "5月",
+                "jun": "6月",
+                "jul": "7月",
+                "aug": "8月",
+                "sep": "9月",
+                "oct": "10月",
+                "nov": "11月",
+                "dec": "12月"
+            }
+        },
+        "off": "オフ",
+        "on": "オン",
+        "no": "いいえ",
+        "noActivity": "この期間のプレイアクティビティは記録されていませんでした。",
+        "playedFor": {
+            "0min": "1分未満プレイ",
+            "1min": "1分プレイ",
+            "mins": "$[m]分プレイ",
+            "mins1sec": "$[m]分1秒プレイ",
+            "1min1sec": "1分1秒プレイ",
+            "1minSecs": "1分$[s]秒プレイ",
+            "minsSecs": "$[m]分$[s]秒プレイ",
+            "1hr": "1時間プレイ",
+            "hrs": "$[h]時間プレイ",
+            "hrs1min": "$[h]時間1分プレイ",
+            "1hr1min": "1時間1分プレイ",
+            "1hrMins": "1時間$[m]分プレイ",
+            "hrsMins": "$[h]時間$[m]分プレイ"
+        },
+        "playtime": {
+            "0sec": "0秒",
+            "1sec": "1秒",
+            "secs": "$[s]秒",
+            "1min": "1分",
+            "mins": "$[m]分",
+            "mins1sec": "$[m]分1秒",
+            "1min1sec": "1分1秒",
+            "1minSecs": "1分$[s]秒",
+            "minsSecs": "$[m]分$[s]秒",
+            "1hr": "1時間",
+            "hrs": "$[h]時間",
+            "hrs1min": "$[h]時間1分",
+            "1hr1min": "1時間1分",
+            "1hrMins": "1時間$[m]分",
+            "hrsMins": "$[h]時間$[m]分"
+        },
+        "playtimeHours": "プレイ時間（時間単位）",
+        "playtimeMinutes": "プレイ時間（分単位）",
+        "PM": "PM",
+        "pm": "pm",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "すべてのアクティビティ",
+            "recentActivity": "最近のアクティビティ",
+            "settings": "設定"
+        },
+        "sort": {
+            "firstPlayed": "最初のプレイタイムで",
+            "heading": "タイトルを並べ替え",
+            "leastLaunched": "最少起動で",
+            "leastPlaytime": "最小プレイタイムで",
+            "mostLaunched": "最も起動で",
+            "mostPlaytime": "最もプレイタイムで",
+            "name": "名前で",
+            "recentlyPlayed": "最近プレイしたで"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "$[t]回プレイ",
+            "once": "1回プレイ"
+        },
+        "totalPlaytime": {
+            "heading": "合計プレイ時間:",
+            "0sec": "合計プレイ時間: 0秒",
+            "0min": "合計プレイ時間: 0分",
+            "1min": "合計プレイ時間: 1分",
+            "mins": "合計プレイ時間: $[m]分",
+            "mins1sec": "合計プレイ時間: $[m]分1秒",
+            "1min1sec": "合計プレイ時間: 1分1秒",
+            "1minSecs": "合計プレイ時間: 1分$[s]秒",
+            "minsSecs": "合計プレイ時間: $[m]分$[s]秒",
+            "1hr": "合計プレイ時間: 1時間",
+            "hrs": "合計プレイ時間: $[h]時間",
+            "hrs1min": "合計プレイ時間: $[h]時間1分",
+            "1hr1min": "合計プレイ時間: 1時間1分",
+            "1hrMins": "合計プレイ時間: 1時間$[m]分",
+            "hrsMins": "合計プレイ時間: $[h]時間$[m]分"
+        },
+        "view": {
+            "day": "日ごとに",
+            "heading": "アクティビティを見る",
+            "month": "月ごと",
+            "year": "年ごと"
+        },
+        "yes": "はい"
+    },
+    "customTheme": {
+        "accent": "アクセント",
+        "altBackground": "背景パネル",
+        "apply": "適用",
+        "background": "背景",
+        "picker": {
+            "alpha": "アルファ",
+            "blue": "青",
+            "green": "緑",
+            "red": "赤",
+            "tip": "ヒント: ZL/ZRを押し続けると値をより速く変更できます！"
+        },
+        "heading": "テーマをカスタマイズ",
+        "highlight1": "ハイライトアニメーション1",
+        "highlight2": "ハイライトアニメーション2",
+        "highlightBG": "ハイライト背景",
+        "image": "背景画像を使用",
+        "imageError": {
+            "body": "画像が見つからないか破損しています。正しく名前が付けられ/保存され、/config/NX-Activity-Log/background.pngに配置されているか確認してください",
+            "heading": "エラーが発生しました..."
+        },
+        "imageHint": "/config/NX-Activity-Log/background.pngにある画像をアプリケーションの背景として設定します。画像が1280x720でない場合、フィットするようにサイズが変更されます。",
+        "line": "ライン",
+        "mutedLine": "薄暗いライン",
+        "mutedText": "薄暗いテキスト",
+        "preset": "プリセットからロード",
+        "selected": "選択済み",
+        "text": "テキスト"
+    },
+    "details": {
+        "allTime": "すべての時間のアクティビティ",
+        "avgPlaytime": "平均プレイ時間",
+        "break": {
+            "appClosed": "アプリケーション終了",
+            "appLaunched": "アプリケーション起動",
+            "appResumed": "アプリケーション再開",
+            "appSuspended": "アプリケーション一時停止",
+            "heading": "プレイセッションの詳細",
+            "length": "セッション長",
+            "playtime": "合計プレイ時間"
+        },
+        "firstPlayed": "最初にプレイ",
+        "lastPlayed": "最後にプレイ",
+        "playSessions": "プレイセッション",
+        "playtime": "プレイ時間",
+        "popup": {
+            "heading": "プレイセッションは、ゲームが起動されてから連続して終了されるまでの時間を表します。",
+            "msg1": "起動時間、終了時間、プレイ時間、および全体のプレイ時間の割合が表示されます。",
+            "msg2": "詳細な内訳を表示するにはセッションを選択してください。",
+            "msg3": "注: アスタリスクのあるセッションは、選択された日付より前および/または後に終了します。そのプレイ時間は現在の時間範囲を反映するように調整されていますが、その内訳にはセッションの全期間が表示されます。"
+        },
+        "timesPlayed": {
+            "heading": "プレイ回数",
+            "multiple": "$[t]回",
+            "once": "1回"
+        }
+    },
+    "hideTitles": {
+        "heading": "非表示にするタイトルを選択",
+        "save": "セーブ",
+        "titleHidden": "タイトル非表示",
+        "titlesHidden": "タイトル非表示"
+    },
+    "recentActivity": {
+        "titleHeading": "プレイしたタイトル"
+    },
+    "settings": {
+        "about": "私のアプリを使ってくれてありがとう！役に立って嬉しいです！ :)",
+        "appearance": {
+            "24H": "24時間制を使用",
+            "graph": "グラフの値を表示",
+            "graphHint": "グラフ上の各バーの上に値を表示するかどうかを切り替えます。",
+            "heading": "外観",
+            "language": "言語",
+            "theme": {
+                "auto": "自動",
+                "custom": "カスタム",
+                "dark": "基本ブラック",
+                "heading": "テーマ",
+                "light": "基本ホワイト"
+            },
+            "themeEdit": "テーマをカスタマイズ",
+            "themeHint": "アプリケーションで使用するテーマ。自動はSwitchの設定に基づいて黒/白を選択します。カスタムを選択して背景画像を設定し、色を調整します。"
+        },
+        "importExport": {
+            "confirmDelete": "すべてのインポートされたデータを削除してもよろしいですか？",
+            "confirmDeleteBody": "この操作は元に戻せません。",
+            "deleteImport": "インポートされたデータを削除",
+            "deleteImportHint": "インポートしたデータを削除します。本体の履歴は変更せず、即時反映されます。",
+            "deleteSuccessful": "インポートされたデータが正常に削除されました。",
+            "export": "プレイデータをJSONにエクスポート",
+            "exporting": "データをエクスポート中...",
+            "exportHint": "すべてのユーザーのプレイデータを/switch/NX-Activity-Log/export.jsonのJSONにエクスポートします。このファイルが既に存在する場合は上書きされます。",
+            "exportSuccessful": "プレイデータが正常にエクスポートされました。",
+            "import": "JSONからプレイデータをインポート",
+            "importing": "データをインポート中...",
+            "importHint": "/switch/NX-Activity-Log/import.jsonを読み込み、以前のインポートを置き換えます。同名のユーザーに関連付け、変更は即時反映されます。",
+            "importSuccessful": "プレイデータが正常にインポートされました。",
+            "heading": "インポート/エクスポート",
+            "noImportFile": "必要な場所にimport.jsonが見つかりませんでした。"
+        },
+        "launch": {
+            "heading": "起動オプション",
+            "screen": "デフォルト画面",
+            "screenHint": "起動時/ユーザー選択後の表示画面。",
+            "sort": "デフォルトの並べ替え方法",
+            "sortHint": "起動時に使用する「すべてのアクティビティ」の並べ替え方法。",
+            "view": "デフォルトの表示タイプ",
+            "viewHint": "起動時に表示するアクティビティ期間。"
+        },
+        "other": {
+            "adjust": "プレイ時間を調整",
+            "adjustHint": "選択したユーザーの各タイトルのプレイ時間を個別に調整します。",
+            "heading": "その他のオプション",
+            "hide": "タイトルを非表示",
+            "hideHint": "NX-Activity-Log内で非表示にするタイトルを選択します。",
+            "replace": "ユーザーページを置き換え",
+            "replaceBox": {
+                "error": "エラーが発生しました:",
+                "errorMsg1": "このアプリケーションの.nroが予期される場所に見つかりませんでした:",
+                "errorMsg2": "この機能には.nroがこの場所に存在する必要があります。",
+                "errorMsg3": "ファイルとフォルダを移動/名前変更して、もう一度お試しください。",
+                "success": "インストール成功！",
+                "successMsg1": "以下のCFWが検出され、この機能が有効になっています:",
+                "successMsg2": "注: この機能はsysmoduleを使用しません。エラーが発生した場合は、アプリでこの機能を無効にするか、削除してください",
+                "successMsg3": "<cfwコンテンツフォルダ>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "ユーザーページをこのアプリで置き換えます。LayeredFSとAtmosphere 0.10.0+、ReiNX、またはSXOSが必要です。"
+        },
+        "support": "Ko-fiで支援できます:",
+        "translations": "アプリの翻訳に協力してくれた以下の皆さんに感謝します:",
+        "update": "アップデートを確認",
+        "updateHint": "注: 90DNSを使用していると問題が発生する可能性があります。その場合は、もう一度お試しください。"
+    },
+    "update": {
+        "cancel": "キャンセル",
+        "download": {
+            "dl": "ダウンロード中...",
+            "error": "ファイルをダウンロードできません",
+            "success": "アップデートをダウンロードしました！",
+            "successHint": "アプリが今すぐ更新され、終了します。",
+            "successHintPage": "アプリが今すぐ更新され、再起動します。"
+        },
+        "error": {
+            "heading": "アップデートを確認できません！",
+            "tip": "インターネット接続を確認し、後でもう一度お試しください。"
+        },
+        "heading": "アプリケーションを更新",
+        "newAvailable": "バージョン$vが利用可能です！",
+        "update": "更新",
+        "upToDate": "アプリは最新です！",
+        "version": "バージョン$v",
+        "waiting": "GitHubでアップデートを確認中..."
+    },
+    "userSelect": {
+        "heading": "ユーザーを選択"
+    },
+    "lean": {
+        "highlight": "ハイライト",
+        "noUsers": "利用できるユーザーがいません。",
+        "loading": "プレイ履歴を読み込み中…",
+        "loadingBody": "履歴をバックグラウンドで読み込んでいます。",
+        "monthMinimum": "月間グラフの最小目盛り",
+        "changeUser": "ユーザーを変更",
+        "adjustTip": "合計ではなく補正値 • 負の値は減算 • ZL/ZR長押しで10ずつ変更",
+        "saveError": "保存できません。SDカードを確認してください。",
+        "waitLoading": "プレイ履歴の読み込み完了をお待ちください。",
+        "removeForwarderQuestion": "プロフィールアイコンの転送機能を削除しますか？",
+        "removeForwarder": "転送機能を削除",
+        "forwarderRemoved": "転送機能を削除しました。元のユーザーページに戻りました。",
+        "forwarderError": "転送機能の操作に失敗しました。SDカードを確認してください。",
+        "installForwarder": "転送機能を導入",
+        "noCfw": "対応するCFWのコンテンツフォルダーが見つかりません。",
+        "forwarderInstalled": "導入しました。プロフィールアイコンからアプリを開けます。",
+        "readNative": "本体の履歴を読み込み中",
+        "buildIndex": "履歴の索引を作成中",
+        "readImport": "インポート履歴を読み込み中",
+        "finishIndex": "履歴の索引を仕上げ中",
+        "ready": "履歴の準備完了",
+        "exportQuestion": "全ユーザーのデータでexport.jsonを上書きしますか？",
+        "importQuestion": "/switch/NX-Activity-Log/import.jsonをインポートしますか？",
+        "storageError": "ファイル操作に失敗しました。SDカードを確認してください。",
+        "invalidImport": "import.jsonが無効です。既存の履歴は変更されていません。",
+        "nativeError": "本体のプレイ履歴を読み込めませんでした。",
+        "importError": "インポート履歴が無効です。本体の履歴は利用できます。"
+    }
+}

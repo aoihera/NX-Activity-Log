@@ -1,12 +1,8 @@
 {
     "name": "hbloader",
-    "title_id": "0x0100000000001013",
-    "title_id_range_min": "0x0100000000001013",
-    "title_id_range_max": "0x0100000000001013",
     "main_thread_stack_size": "0x100000",
     "main_thread_priority": 44,
     "default_cpu_id": 0,
-    "process_category": 0,
     "pool_partition": 0,
     "is_64_bit": true,
     "address_space_type": 1,
@@ -246,7 +242,7 @@
             "type": "debug_flags",
             "value": {
                 "allow_debug": false,
-		"force_debug_prod": false,
+                "force_debug_prod": false,
                 "force_debug": true
             }
         },
@@ -259,5 +255,15 @@
                 }
             ]
         }
-    ]
+    ],
+    "program_id": "0x0100000000001013",
+    "program_id_range_min": "0x0100000000001013",
+    "program_id_range_max": "0x0100000000001013",
+    "system_resource_size": "0x0",
+    "version": "0x0",
+    "optimize_memory_allocation": false,
+    "disable_device_address_space_merge": false,
+    "enable_alias_region_extra_size": false,
+    "prevent_code_reads": false,
+    "signature_key_generation": 0
 }

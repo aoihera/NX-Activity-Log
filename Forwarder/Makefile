@@ -46,7 +46,7 @@ INCLUDES	:=	include
 APP_VERSION	:=	2.4.5
 
 ifeq ($(RELEASE),)
-	APP_VERSION	:=	$(APP_VERSION)-$(shell git describe --dirty --always)
+	APP_VERSION	:=	$(APP_VERSION)-$(shell git describe --dirty --always 2>/dev/null || echo source)
 endif
 
 #---------------------------------------------------------------------------------

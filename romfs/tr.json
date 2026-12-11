@@ -1,0 +1,387 @@
+{
+    "adjustPlaytime": {
+        "heading": "Oynatma Süresini Ayarla",
+        "picker": {
+            "hour": "Saat",
+            "minute": "Dakika",
+            "second": "Saniye"
+        },
+        "save": "Kaydet"
+    },
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "Sıralama ölçütü: İlk Oynatma Süresi",
+            "leastLaunched": "Sıralama ölçütü: En Az Başlatılan",
+            "leastPlaytime": "Sıralama ölçütü: En Az Oynatma süresi",
+            "mostLaunched": "Sıralama ölçütü: En Çok Başlatılan",
+            "mostPlaytime": "Sıralama ölçütü: En Çok Oynanan",
+            "name": "Sıralama ölçütü: İsme Göre",
+            "recentlyPlayed": "Sıralama ölçütü: En Son Oynanan"
+        }
+    },
+    "common": {
+        "12H": "$[h]$[s]",
+        "activityFor": {
+            "day": "Etkinliğin geçerli olduğu $[m] $[d]$[s]",
+            "dayYear": "Etkinliğin geçerli olduğu $[m] $[d]$[s], $[y]",
+            "month": "Etkinliğin geçerli olduğu $[m] $[y]",
+            "year": "Etkinliğin geçerli olduğu $[y]"
+        },
+        "AM": "AM",
+        "am": "am",
+        "atmosphere": "Atmosphere",
+        "buttonHint": {
+            "back": "Geri",
+            "cancel": "İptal",
+            "date": "Tarih Seç",
+            "exit": "Çıkış",
+            "ok": "Tamam",
+            "sort": "Sırala",
+            "view": "Görünümü Değiştir"
+        },
+        "close": "Kapat",
+        "dateFormat": "$[m] $[d]$[s]",
+        "dateFormatYear": "$[m] $[d]$[s], $[y]",
+        "yearSuffix": "",
+        "dateSuffix": {
+            "nd": "",
+            "rd": "",
+            "st": "",
+            "th": ""
+        },
+        "datePanel": {
+            "headingDate": "Tarihi Görüntüle",
+            "headingMonth": "Ayı Görüntüle",
+            "headingYear": "Yılı Görüntüle",
+            "day": "Gün",
+            "month": "Ay",
+            "year": "Yıl"
+        },
+        "default": "Sistem Varsayılanı",
+        "delete": "Sil",
+        "disabled": "Devre Dışı",
+        "enabled": "Etkin",
+        "heading": "$[name] Kullanıcısının Aktivitesi",
+        "lastPlayed": {
+            "future": "Gelecekte oynandı",
+            "secs": "Son oynatma birkaç saniye önce",
+            "1min": "Son oynatma 1 dakika önce",
+            "mins": "Son oynatma $[m] dakika önce",
+            "1hr": "Son oynatma 1 saat önce",
+            "hrs": "Son oynatma $[h] saat önce",
+            "1day": "Son oynatma 1 gün önce",
+            "days": "Son oynatma $[d] gün önce",
+            "date": "Son oynatma tarihi $[m] $[d]$[s]",
+            "dateYear": "Son oynatma tarihi $[m] $[d]$[s], $[y]"
+        },
+        "loading": {
+            "title": "Yükleniyor...",
+            "done": "Yükleme tamamlandı!",
+            "failed": "Yükleme başarısız oldu!",
+            "finish": "Bitiriliyor...",
+            "init": "Başlatılıyor...",
+            "mergeData": "Veriler birleştiriliyor...",
+            "readImport": "İçe aktarılan veriler okunuyor...",
+            "readPDM": "PDM verileri okunuyor..."
+        },
+        "month": {
+            "jan": "Ocak",
+            "feb": "Şubat",
+            "mar": "Mart",
+            "apr": "Nisan",
+            "may": "Mayıs",
+            "jun": "Haziran",
+            "jul": "Temmuz",
+            "aug": "Ağustos",
+            "sep": "Eylül",
+            "oct": "Ekim",
+            "nov": "Kasım",
+            "dec": "Aralık",
+            "short": {
+                "jan": "Oca",
+                "feb": "Şub",
+                "mar": "Mar",
+                "apr": "Nis",
+                "may": "May",
+                "jun": "Haz",
+                "jul": "Tem",
+                "aug": "Ağu",
+                "sep": "Eyl",
+                "oct": "Eki",
+                "nov": "Kas",
+                "dec": "Ara"
+            }
+        },
+        "off": "Kapalı",
+        "on": "Açık",
+        "no": "Hayır",
+        "noActivity": "Bu zaman dilimi için oynatma aktivitesi kaydedilmedi.",
+        "playedFor": {
+            "0min": "Bir dakikadan az oynandı",
+            "1min": "1 dakika boyunca oynandı",
+            "mins": "$[m] dakika boyunca oynandı",
+            "mins1sec": "$[m] dakika ve 1 saniye boyunca oynandı",
+            "1min1sec": "1 dakika ve 1 saniye boyunca oynandı",
+            "1minSecs": "1 dakika ve $[s] saniye boyunca oynandı",
+            "minsSecs": "$[m] dakika ve $[s] saniye boyunca oynandı",
+            "1hr": "1 saat boyunca oynandı",
+            "hrs": "$[h] saat boyunca oynandı",
+            "hrs1min": "$[h] saat ve 1 dakika boyunca oynandı",
+            "1hr1min": "1 saat ve 1 dakika boyunca oynandı",
+            "1hrMins": "1 saat ve $[m] dakika boyunca oynandı",
+            "hrsMins": "$[h] saat ve $[m] dakika boyunca oynandı"
+        },
+        "playtime": {
+            "0sec": "0 saniye",
+            "1sec": "1 saniye",
+            "secs": "$[s] saniye",
+            "1min": "1 dakika",
+            "mins": "$[m] dakika",
+            "mins1sec": "$[m] dakika ve 1 saniye",
+            "1min1sec": "1 dakika ve 1 saniye",
+            "1minSecs": "1 dakika ve $[s] saniye",
+            "minsSecs": "$[m] dakika ve $[s] saniye",
+            "1hr": "1 saat",
+            "hrs": "$[h] saat",
+            "hrs1min": "$[h] saat ve 1 dakika",
+            "1hr1min": "1 saat ve 1 dakika",
+            "1hrMins": "1 saat ve $[m] dakika",
+            "hrsMins": "$[h] saat ve $[m] dakika"
+        },
+        "playtimeHours": "Oynatma Süresi (saat cinsinden)",
+        "playtimeMinutes": "Oynatma Süresi (dakika cinsinden)",
+        "PM": "PM",
+        "pm": "pm",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "Tüm Aktiviteler",
+            "recentActivity": "Son Aktiviteler",
+            "settings": "Ayarlar"
+        },
+        "sort": {
+            "firstPlayed": "İlk Oynatma Süresine Göre",
+            "heading": "Başlıkları Sırala",
+            "leastLaunched": "En Az Başlatılana Göre",
+            "leastPlaytime": "En Az Oynatma Süresine Göre",
+            "mostLaunched": "En Çok Başlatılana Göre",
+            "mostPlaytime": "En Çok Oynatma Süresine Göre",
+            "name": "İsme Göre",
+            "recentlyPlayed": "En Son Oynanana Göre"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "$[t] kez oynandı",
+            "once": "1 kez oynandı"
+        },
+        "totalPlaytime": {
+            "heading": "Toplam Oynatma Süresi:",
+            "0sec": "Toplam Oynatma Süresi: 0 saniye",
+            "0min": "Toplam Oynatma Süresi: 0 dakika",
+            "1min": "Toplam Oynatma Süresi: 1 dakika",
+            "mins": "Toplam Oynatma Süresi: $[m] dakika",
+            "mins1sec": "Toplam Oynatma Süresi: $[m] dakika ve 1 saniye",
+            "1min1sec": "Toplam Oynatma Süresi: 1 dakika ve 1 saniye",
+            "1minSecs": "Toplam Oynatma Süresi: 1 dakika ve $[s] saniye",
+            "minsSecs": "Toplam Oynatma Süresi: $[m] dakika ve $[s] saniye",
+            "1hr": "Toplam Oynatma Süresi: 1 saat",
+            "hrs": "Toplam Oynatma Süresi: $[h] saat",
+            "hrs1min": "Toplam Oynatma Süresi: $[h] saat ve 1 dakika",
+            "1hr1min": "Toplam Oynatma Süresi: 1 saat ve 1 dakika",
+            "1hrMins": "Toplam Oynatma Süresi: 1 saat ve $[m] dakika",
+            "hrsMins": "Toplam Oynatma Süresi: $[h] saat ve $[m] dakika"
+        },
+        "view": {
+            "day": "Güne Göre",
+            "heading": "Aktiviteyi Görüntüle",
+            "month": "Ay Üzerinden",
+            "year": "Yıl Üzerinden"
+        },
+        "yes": "Evet"
+    },
+    "customTheme": {
+        "accent": "Vurgu Rengi",
+        "altBackground": "Arka Plan Paneli",
+        "apply": "Uygula",
+        "background": "Arka Plan",
+        "picker": {
+            "alpha": "Alfa",
+            "blue": "Mavi",
+            "green": "Yeşil",
+            "red": "Kırmızı",
+            "tip": "İpucu: Değerleri daha hızlı değiştirmek için ZL/ZR'yi basılı tutun!"
+        },
+        "heading": "Temayı Özelleştir",
+        "highlight1": "Vurgu Animasyonu 1",
+        "highlight2": "Vurgu Animasyonu 2",
+        "highlightBG": "Vurgu Arka Planı",
+        "image": "Arka Plan Görseli Kullan",
+        "imageError": {
+            "body": "Görsel bulunamadı ya da bozuk. Lütfen doğru şekilde adlandırılıp kaydedildiğinden ve /config/NX-Activity-Log/background.png konumunda olduğundan emin olun",
+            "heading": "Bir hata oluştu..."
+        },
+        "imageHint": "/config/NX-Activity-Log/background.png konumundaki görseli uygulamanın arka planı olarak ayarla. Görsel 1280x720 değilse sığdırmak için yeniden boyutlandırılır.",
+        "line": "Çizgi",
+        "mutedLine": "Soluk Çizgi",
+        "mutedText": "Soluk Metin",
+        "preset": "Ön Ayar'dan Yükle",
+        "selected": "Seçildi",
+        "text": "Metin"
+    },
+    "details": {
+        "allTime": "Tüm Zamanlarda Aktivite",
+        "avgPlaytime": "Ortalama Oynatma Süresi",
+        "break": {
+            "appClosed": "Uygulama Kapandı",
+            "appLaunched": "Uygulama Başlatıldı",
+            "appResumed": "Uygulama Devam Etti",
+            "appSuspended": "Uygulama Askıya Alındı",
+            "heading": "Oynatma Oturumu Ayrıntıları",
+            "length": "Oturum Süresi",
+            "playtime": "Toplam Oynatma Süresi"
+        },
+        "firstPlayed": "İlk Oynatma",
+        "lastPlayed": "Son Oynatma",
+        "playSessions": "Oynatma Oturumları",
+        "playtime": "Oynatma Süresi",
+        "popup": {
+            "heading": "Bir Oynatma Oturumu, bir oyunun başlatıldığından ardışık olarak çıkış yapıldığına kadar geçen süreyi temsil eder.",
+            "msg1": "Başlatma zamanı, çıkış zamanı, oynatma süresi ve toplam oynatma süresinin yüzdesi gösterilir.",
+            "msg2": "Daha ayrıntılı bir dökümü görüntülemek için bir oturum seçin.",
+            "msg3": "Not: Yıldız işaretiyle başlayan oturumlar seçilen tarihten önce başlar ve/veya sonra biter. Oynatma süreleri mevcut zaman aralığını yansıtacak şekilde ayarlanmıştır, ancak döküm tüm oturum süresini gösterecektir."
+        },
+        "timesPlayed": {
+            "heading": "Oynatma Sayısı",
+            "multiple": "$[t] kez",
+            "once": "1 kez"
+        }
+    },
+    "hideTitles": {
+        "heading": "Gizlenecek Başlıkları Seç",
+        "save": "Kaydet",
+        "titleHidden": "başlık gizlendi",
+        "titlesHidden": "başlık gizlendi"
+    },
+    "recentActivity": {
+        "titleHeading": "Oynatılan Başlıklar"
+    },
+    "settings": {
+        "about": "Uygulamamı kullandığınız için teşekkürler! Umarım faydalı olmuştur! :)",
+        "appearance": {
+            "24H": "24 Saatlik Zaman Kullan",
+            "graph": "Grafik Değerlerini Göster",
+            "graphHint": "Grafiklerde her çubuğun üzerindeki değerlerin görünürlüğünü açar/kapatır.",
+            "heading": "Görünüm",
+            "language": "Dil",
+            "theme": {
+                "auto": "Otomatik",
+                "custom": "Özel",
+                "dark": "Temel Siyah",
+                "heading": "Tema",
+                "light": "Temel Beyaz"
+            },
+            "themeEdit": "Temayı Özelleştir",
+            "themeHint": "Uygulama için kullanılacak tema. Otomatik, Switch ayarlarınıza göre siyah/beyaz seçer. Arka plan görseli ayarlamak ve renkleri ayarlamak için Özel'i seçin."
+        },
+        "importExport": {
+            "confirmDelete": "İçe aktarılan tüm verileri silmek istediğinizden emin misiniz?",
+            "confirmDeleteBody": "Bu işlem geri alınamaz.",
+            "deleteImport": "İçe Aktarılan Verileri Sil",
+            "deleteImportHint": "İçe aktarılan verileri siler; yerel geçmiş değişmez. Değişiklikler hemen uygulanır.",
+            "deleteSuccessful": "İçe aktarılan veriler başarıyla silindi.",
+            "export": "Oynatma Verilerini JSON'a Aktar",
+            "exporting": "Veriler dışa aktarılıyor...",
+            "exportHint": "Tüm kullanıcıların oynatma verilerini /switch/NX-Activity-Log/export.json konumundaki bir JSON dosyasına aktarın. Dosya zaten varsa üzerine yazılır.",
+            "exportSuccessful": "Oynatma verileri başarıyla dışa aktarıldı.",
+            "import": "Oynatma Verilerini JSON'dan İçe Aktar",
+            "importing": "Veriler içe aktarılıyor...",
+            "importHint": "/switch/NX-Activity-Log/import.json önceki içe aktarılan verilerin yerini alır. Kullanıcılar ada göre eşleştirilir. Değişiklikler hemen uygulanır.",
+            "importSuccessful": "Oynatma verileri başarıyla içe aktarıldı.",
+            "heading": "İçe/Dışa Aktar",
+            "noImportFile": "Gerekli konumda import.json bulunamadı."
+        },
+        "launch": {
+            "heading": "Başlatma Seçenekleri",
+            "screen": "Varsayılan Ekran",
+            "screenHint": "Başlatma/kullanıcı seçimi sonrası gösterilecek ekran.",
+            "sort": "Varsayılan Sıralama Yöntemi",
+            "sortHint": "Başlatma sırasında 'Tüm Aktiviteler' için kullanılacak sıralama yöntemi.",
+            "view": "Varsayılan Görünüm Türü",
+            "viewHint": "Başlatma sırasında görüntülenecek aktivite dönemi."
+        },
+        "other": {
+            "adjust": "Oynatma Süresini Ayarla",
+            "adjustHint": "Seçilen kullanıcı için her başlığın oynatma süresini ayrı ayrı ayarlayın.",
+            "heading": "Diğer Seçenekler",
+            "hide": "Başlıkları Gizle",
+            "hideHint": "NX-Activity-Log içinde gizlenecek başlıkları seçin.",
+            "replace": "Kullanıcı Sayfasını Değiştir",
+            "replaceBox": {
+                "error": "Bir hata oluştu:",
+                "errorMsg1": "Bu uygulamanın .nro dosyası beklenen konumda bulunamadı:",
+                "errorMsg2": "Bu özellik .nro dosyasının bu konumda bulunmasını gerektirir.",
+                "errorMsg3": "Lütfen tüm dosya ve klasörleri taşıyın/yeniden adlandırın ve tekrar deneyin.",
+                "success": "Yükleme Başarılı!",
+                "successMsg1": "Aşağıdaki CFW'ler algılandı ve bu özelliğe sahip:",
+                "successMsg2": "Not: Bu özellik bir sysmodule kullanmaz, herhangi bir hata ile karşılaşırsanız uygulamadaki bu özelliği devre dışı bırakın veya silin",
+                "successMsg3": "<cfw içerik klasörü>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "Kullanıcı Sayfasını bu uygulamayla değiştirin. LayeredFS ve Atmosphere 0.10.0+, ReiNX veya SXOS gerektirir."
+        },
+        "support": "Beni Ko-fi üzerinden destekleyebilirsiniz:",
+        "translations": "Uygulamanın çevrilmesinde yardım eden aşağıdaki kişilere teşekkür ederiz:",
+        "update": "Güncellemeleri Kontrol Et",
+        "updateHint": "Not: 90DNS kullanıyorsanız sorunlar yaşayabilirsiniz. Bu durumda daha sonra tekrar deneyin."
+    },
+    "update": {
+        "cancel": "İptal",
+        "download": {
+            "dl": "İndiriliyor...",
+            "error": "Dosya indirilemedi",
+            "success": "Güncelleme indirildi!",
+            "successHint": "Uygulama şimdi güncellenecek ve kapanacak.",
+            "successHintPage": "Uygulama şimdi güncellenecek ve yeniden başlatılacak."
+        },
+        "error": {
+            "heading": "Bir güncelleme kontrol edilemedi!",
+            "tip": "İnternet bağlantınızı kontrol edin ve/veya daha sonra tekrar deneyin."
+        },
+        "heading": "Uygulamayı Güncelle",
+        "newAvailable": "Sürüm $[v] mevcut!",
+        "update": "Güncelle",
+        "upToDate": "Uygulamanız güncel!",
+        "version": "Sürüm $[v]",
+        "waiting": "GitHub'da güncellemeler kontrol ediliyor..."
+    },
+    "userSelect": {
+        "heading": "Bir Kullanıcı Seç"
+    },
+    "lean": {
+        "highlight": "Vurgu",
+        "noUsers": "Kullanılabilir kullanıcı hesabı yok.",
+        "loading": "Oyun geçmişi yükleniyor…",
+        "loadingBody": "Geçmişiniz arka planda okunuyor.",
+        "monthMinimum": "Aylık grafiğin en düşük ölçeği",
+        "changeUser": "Kullanıcı değiştir",
+        "adjustTip": "Toplam değil, düzeltme • Negatif değerler çıkarılır • ZL/ZR: 10’lu adım",
+        "saveError": "Kaydedilemedi. SD kartı kontrol edin.",
+        "waitLoading": "Oyun geçmişinin yüklenmesini bekleyin.",
+        "removeForwarderQuestion": "Profil simgesi kısayolu kaldırılsın mı?",
+        "removeForwarder": "Kısayolu kaldır",
+        "forwarderRemoved": "Kısayol kaldırıldı. Özgün kullanıcı sayfası geri yüklendi.",
+        "forwarderError": "Kısayol işlemi başarısız. SD kartı kontrol edin.",
+        "installForwarder": "Kısayolu yükle",
+        "noCfw": "Desteklenen CFW içerik klasörü bulunamadı.",
+        "forwarderInstalled": "Kısayol yüklendi. Uygulamayı açmak için profil simgenizi seçin.",
+        "readNative": "Konsol geçmişi okunuyor",
+        "buildIndex": "Geçmiş dizini oluşturuluyor",
+        "readImport": "İçe aktarılan geçmiş okunuyor",
+        "finishIndex": "Geçmiş dizini tamamlanıyor",
+        "ready": "Geçmiş hazır",
+        "exportQuestion": "export.json tüm kullanıcıların verileriyle değiştirilsin mi?",
+        "importQuestion": "/switch/NX-Activity-Log/import.json içe aktarılsın mı?",
+        "storageError": "Dosya işlemi başarısız. SD kartı kontrol edin.",
+        "invalidImport": "Geçersiz import.json. Mevcut geçmiş değiştirilmedi.",
+        "nativeError": "Yerel oyun geçmişi okunamadı.",
+        "importError": "İçe aktarılan geçmiş bozuk; yerel geçmiş hâlâ kullanılabilir."
+    }
+}

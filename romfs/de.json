@@ -1,0 +1,387 @@
+{
+    "adjustPlaytime": {
+        "heading": "Spielzeit anpassen",
+        "picker": {
+            "hour": "Stunde",
+            "minute": "Minute",
+            "second": "Sekunde"
+        },
+        "save": "Speichern"
+    },
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "Sortieren nach: Zuerst gespielt",
+            "leastLaunched": "Sortieren nach: Am seltensten aufgerufen",
+            "leastPlaytime": "Sortieren nach: Spielzeit aufsteigend",
+            "mostLaunched": "Sortieren nach: Am meisten aufgerufen",
+            "mostPlaytime": "Sortieren nach: Spielzeit absteigend",
+            "name": "Sortieren nach: Name",
+            "recentlyPlayed": "Sortieren nach: Zuletzt gespielt"
+        }
+    },
+    "common": {
+        "12H": "$[h]$[s]",
+        "activityFor": {
+            "day": "Aktivität für den $[d]. $[m]",
+            "dayYear": "Aktivität für den $[d]. $[m] $[y]",
+            "month": "Aktivität für $[m] $[y]",
+            "year": "Aktivität für $[y]"
+        },
+        "AM": "AM",
+        "am": "am",
+        "atmosphere": "Atmosphäre",
+        "buttonHint": {
+            "back": "Zurück",
+            "cancel": "Abbrechen",
+            "date": "Datum auswählen",
+            "exit": "Beenden",
+            "ok": "OK",
+            "sort": "Sortieren",
+            "view": "Ansicht ändern"
+        },
+        "close": "Schließen",
+        "dateFormat": "$[d]. $[m]",
+        "dateFormatYear": "$[d]. $[m] $[y]",
+        "yearSuffix": "",
+        "dateSuffix": {
+            "nd": ".",
+            "rd": ".",
+            "st": ".",
+            "th": "."
+        },
+        "datePanel": {
+            "headingDate": "Datum anzeigen",
+            "headingMonth": "Monat anzeigen",
+            "headingYear": "Jahr anzeigen",
+            "day": "Tag",
+            "month": "Monat",
+            "year": "Jahr"
+        },
+        "default": "Systemstandard",
+        "delete": "Löschen",
+        "disabled": "Deaktiviert",
+        "enabled": "Aktiviert",
+        "heading": "$[name]'s Aktivität",
+        "lastPlayed": {
+            "future": "In der Zukunft gespielt",
+            "secs": "Zuletzt vor Sekunden gespielt",
+            "1min": "Zuletzt vor 1 Minute gespielt",
+            "mins": "Zuletzt vor $[m] Minuten gespielt",
+            "1hr": "Zuletzt vor 1 Stunde gespielt",
+            "hrs": "Zuletzt vor $[h] Stunden gespielt",
+            "1day": "Zuletzt vor 1 Tag gespielt",
+            "days": "Zuletzt vor $[d] Tagen gespielt",
+            "date": "Zuletzt gespielt am $[d]. $[m]",
+            "dateYear": "Zuletzt gespielt am $[d]. $[m] $[y]"
+        },
+        "loading": {
+            "title": "Laden...",
+            "done": "Laden abgeschlossen!",
+            "failed": "Laden fehlgeschlagen!",
+            "finish": "Fertigstellen...",
+            "init": "Initialisieren...",
+            "mergeData": "Daten zusammenführen...",
+            "readImport": "Importierte Daten lesen...",
+            "readPDM": "PDM-Daten lesen..."
+        },
+        "month": {
+            "jan": "Januar",
+            "feb": "Februar",
+            "mar": "März",
+            "apr": "April",
+            "may": "Mai",
+            "jun": "Juni",
+            "jul": "Juli",
+            "aug": "August",
+            "sep": "September",
+            "oct": "Oktober",
+            "nov": "November",
+            "dec": "Dezember",
+            "short": {
+                "jan": "Jan",
+                "feb": "Feb",
+                "mar": "Mär",
+                "apr": "Apr",
+                "may": "Mai",
+                "jun": "Jun",
+                "jul": "Jul",
+                "aug": "Aug",
+                "sep": "Sep",
+                "oct": "Okt",
+                "nov": "Nov",
+                "dec": "Dez"
+            }
+        },
+        "off": "Aus",
+        "on": "An",
+        "no": "Nein",
+        "noActivity": "Für diesen Zeitraum wurde keine Spielaktivität aufgezeichnet.",
+        "playedFor": {
+            "0min": "Gespielt für weniger als eine Minute",
+            "1min": "Gespielt für 1 Minute",
+            "mins": "Gespielt für $[m] Minuten",
+            "mins1sec": "Gespielt für $[m] Minuten und 1 Sekunde",
+            "1min1sec": "Gespielt für 1 Minute und 1 Sekunde",
+            "1minSecs": "Gespielt für 1 Minute und $[s] Sekunden",
+            "minsSecs": "Gespielt für $[m] Minuten und $[s] Sekunden",
+            "1hr": "Gespielt für 1 Stunde",
+            "hrs": "Gespielt für $[h] Stunden",
+            "hrs1min": "Gespielt für $[h] Stunden und 1 Minute",
+            "1hr1min": "Gespielt für 1 Stunde und 1 Minute",
+            "1hrMins": "Gespielt für 1 Stunde und $[m] Minuten",
+            "hrsMins": "Gespielt für $[h] Stunden und $[m] Minuten"
+        },
+        "playtime": {
+            "0sec": "0 Sekunden",
+            "1sec": "1 Sekunde",
+            "secs": "$[s] Sekunden",
+            "1min": "1 Minute",
+            "mins": "$[m] Minuten",
+            "mins1sec": "$[m] Minuten und 1 Sekunde",
+            "1min1sec": "1 Minute und 1 Sekunde",
+            "1minSecs": "1 Minute und $[s] Sekunden",
+            "minsSecs": "$[m] Minuten und $[s] Sekunden",
+            "1hr": "1 Stunde",
+            "hrs": "$[h] Stunden",
+            "hrs1min": "$[h] Stunden und 1 Minute",
+            "1hr1min": "1 Stunde und 1 Minute",
+            "1hrMins": "1 Stunde und $[m] Minuten",
+            "hrsMins": "$[h] Stunden und $[m] Minuten"
+        },
+        "playtimeHours": "Spielzeit (in Stunden)",
+        "playtimeMinutes": "Spielzeit (in Minuten)",
+        "PM": "PM",
+        "pm": "pm",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "Alle Aktivitäten",
+            "recentActivity": "Letzte Aktivitäten",
+            "settings": "Einstellungen"
+        },
+        "sort": {
+            "firstPlayed": "Nach erstem Spielen",
+            "heading": "Titel sortieren",
+            "leastLaunched": "Nach seltenstem Aufruf",
+            "leastPlaytime": "Nach kürzester Spielzeit",
+            "mostLaunched": "Nach häufigstem Aufruf",
+            "mostPlaytime": "Nach längster Spielzeit",
+            "name": "Nach Name",
+            "recentlyPlayed": "Nach zuletzt gespielt"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "$[t] mal gespielt",
+            "once": "1 mal gespielt"
+        },
+        "totalPlaytime": {
+            "heading": "Gesamte Spielzeit:",
+            "0sec": "Gesamte Spielzeit: 0 Sekunden",
+            "0min": "Gesamte Spielzeit: 0 Minuten",
+            "1min": "Gesamte Spielzeit: 1 Minute",
+            "mins": "Gesamte Spielzeit: $[m] Minuten",
+            "mins1sec": "Gesamte Spielzeit: $[m] Minuten und 1 Sekunde",
+            "1min1sec": "Gesamte Spielzeit: 1 Minute und 1 Sekunde",
+            "1minSecs": "Gesamte Spielzeit: 1 Minute und $[s] Sekunden",
+            "minsSecs": "Gesamte Spielzeit: $[m] Minuten und $[s] Sekunden",
+            "1hr": "Gesamte Spielzeit: 1 Stunde",
+            "hrs": "Gesamte Spielzeit: $[h] Stunden",
+            "hrs1min": "Gesamte Spielzeit: $[h] Stunden und 1 Minute",
+            "1hr1min": "Gesamte Spielzeit: 1 Stunde und 1 Minute",
+            "1hrMins": "Gesamte Spielzeit: 1 Stunde und $[m] Minuten",
+            "hrsMins": "Gesamte Spielzeit: $[h] Stunden und $[m] Minuten"
+        },
+        "view": {
+            "day": "Nach Tag",
+            "heading": "Aktivität sehen",
+            "month": "Nach Monat",
+            "year": "Nach Jahr"
+        },
+        "yes": "Ja"
+    },
+    "customTheme": {
+        "accent": "Akzent",
+        "altBackground": "Hintergrund Panel",
+        "apply": "Anwenden",
+        "background": "Hintergrund",
+        "picker": {
+            "alpha": "Alpha",
+            "blue": "Blau",
+            "green": "Grün",
+            "red": "Rot",
+            "tip": "Tipp: Halte ZL/ZR gedrückt, um Werte schneller zu ändern!"
+        },
+        "heading": "Design anpassen",
+        "highlight1": "Hervorhebungsanimation 1",
+        "highlight2": "Hervorhebungsanimation 2",
+        "highlightBG": "Hervorhebungshintergrund",
+        "image": "Hintergrundbild benutzen",
+        "imageError": {
+            "body": "Das Bild konnte nicht gefunden werden oder ist beschädigt. Bitte überprüfe, ob es richtig benannt/gespeichert und unter /config/NX-Activity-Log/background.png abgelegt ist",
+            "heading": "Ein Fehler ist aufgetreten..."
+        },
+        "imageHint": "Lege das Bild unter /config/NX-Activity-Log/background.png als Hintergrund der Anwendung fest. Wenn das Bild nicht 1280x720 ist, wird es angepasst.",
+        "line": "Linie",
+        "mutedLine": "Gedimmte Linie",
+        "mutedText": "Gedimmter Text",
+        "preset": "Aus Voreinstellung laden",
+        "selected": "Ausgewählt",
+        "text": "Text"
+    },
+    "details": {
+        "allTime": "Gesamte Aktivität",
+        "avgPlaytime": "Durchschnittliche Spielzeit",
+        "break": {
+            "appClosed": "Anwendung geschlossen",
+            "appLaunched": "Anwendung gestartet",
+            "appResumed": "Anwendung fortgesetzt",
+            "appSuspended": "Anwendung angehalten",
+            "heading": "Spielsitzung Details",
+            "length": "Sitzungsdauer",
+            "playtime": "Gesamte Spielzeit"
+        },
+        "firstPlayed": "Erstmals gespielt",
+        "lastPlayed": "Zuletzt gespielt",
+        "playSessions": "Spielsitzungen",
+        "playtime": "Spielzeit",
+        "popup": {
+            "heading": "Eine Spielsitzung repräsentiert die Zeit zwischen dem Start und dem Beenden eines Spiels.",
+            "msg1": "Die Startzeit, Beendigungszeit, Spielzeit und der Prozentsatz der Gesamtspielzeit werden angezeigt.",
+            "msg2": "Wähle eine Sitzung aus, um eine detailliertere Aufschlüsselung anzuzeigen.",
+            "msg3": "Hinweis: Sitzungen mit einem Sternchen beginnen vor und/oder enden nach dem ausgewählten Datum. Ihre Spielzeit wurde angepasst, um den aktuellen Zeitraum widerzuspiegeln, jedoch zeigt ihre Aufschlüsselung die volle Dauer der Sitzung an."
+        },
+        "timesPlayed": {
+            "heading": "Anzahl gespielt",
+            "multiple": "$[t] mal",
+            "once": "1 mal"
+        }
+    },
+    "hideTitles": {
+        "heading": "Titel zum Verstecken auswählen",
+        "save": "Speichern",
+        "titleHidden": "Titel versteckt",
+        "titlesHidden": "Titel versteckt"
+    },
+    "recentActivity": {
+        "titleHeading": "Gespielte Titel"
+    },
+    "settings": {
+        "about": "Danke, dass du meine App benutzt! Ich hoffe sie ist nützlich! :)",
+        "appearance": {
+            "24H": "24-Stunden-Zeit verwenden",
+            "graph": "Diagrammwerte anzeigen",
+            "graphHint": "Legt fest, ob Werte über den Balken in Diagrammen sichtbar sind.",
+            "heading": "Aussehen",
+            "language": "Sprache",
+            "theme": {
+                "auto": "Automatisch",
+                "custom": "Benutzerdefiniert",
+                "dark": "Einfach Schwarz",
+                "heading": "Design",
+                "light": "Einfach Weiß"
+            },
+            "themeEdit": "Design anpassen",
+            "themeHint": "Das für die Anwendung zu verwendende Design. Automatisch wählt schwarz/weiß basierend auf deinen Switch-Einstellungen. Wähle Benutzerdefiniert, um ein Hintergrundbild festzulegen und Farben anzupassen."
+        },
+        "importExport": {
+            "confirmDelete": "Bist du sicher, dass du alle importierten Daten löschen möchtest?",
+            "confirmDeleteBody": "Diese Aktion kann nicht rückgängig gemacht werden.",
+            "deleteImport": "Importierte Daten löschen",
+            "deleteImportHint": "Löscht importierte Daten, nicht den nativen Verlauf. Änderungen gelten sofort.",
+            "deleteSuccessful": "Importierte Daten erfolgreich gelöscht.",
+            "export": "Spieldaten als JSON exportieren",
+            "exporting": "Daten werden exportiert...",
+            "exportHint": "Exportiere alle Benutzer-Spieldaten in eine JSON unter /switch/NX-Activity-Log/export.json. Diese Datei wird überschrieben, falls sie bereits existiert.",
+            "exportSuccessful": "Spieldaten erfolgreich exportiert.",
+            "import": "Spieldaten aus JSON importieren",
+            "importing": "Daten werden importiert...",
+            "importHint": "Importiert /switch/NX-Activity-Log/import.json und ersetzt frühere Importe. Zuordnung über Benutzernamen. Änderungen gelten sofort.",
+            "importSuccessful": "Spieldaten erfolgreich importiert.",
+            "heading": "Import/Export",
+            "noImportFile": "import.json wurde am erforderlichen Ort nicht gefunden."
+        },
+        "launch": {
+            "heading": "Startoptionen",
+            "screen": "Standardbildschirm",
+            "screenHint": "Der beim Start/nach Auswahl eines Benutzers anzuzeigende Bildschirm.",
+            "sort": "Standardsortiermethode",
+            "sortHint": "Die für 'Alle Aktivitäten' beim Start zu verwendende Sortiermethode.",
+            "view": "Standardansichtstyp",
+            "viewHint": "Der beim Start anzuzeigende Aktivitätszeitraum."
+        },
+        "other": {
+            "adjust": "Spielzeit anpassen",
+            "adjustHint": "Passe die Spielzeit jedes Titels individuell für den ausgewählten Benutzer an.",
+            "heading": "Andere Optionen",
+            "hide": "Titel verstecken",
+            "hideHint": "Wähle Titel, die innerhalb von NX-Activity-Log versteckt werden sollen.",
+            "replace": "Benutzerseite ersetzen",
+            "replaceBox": {
+                "error": "Ein Fehler ist aufgetreten:",
+                "errorMsg1": "Die .nro dieser Anwendung wurde nicht am erwarteten Ort gefunden:",
+                "errorMsg2": "Diese Funktion benötigt die .nro an diesem Ort.",
+                "errorMsg3": "Bitte verschiebe/benenne alle Dateien + Ordner um und versuche es erneut.",
+                "success": "Installation erfolgreich!",
+                "successMsg1": "Die folgenden CFWs wurden erkannt und haben diese Funktion aktiviert:",
+                "successMsg2": "Hinweis: Diese Funktion verwendet kein Sysmodule. Falls du Fehler feststellst, deaktiviere diese Funktion in der App oder lösche",
+                "successMsg3": "<cfw-Inhaltsordner>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "Ersetze die Benutzerseite mit dieser App. Benötigt LayeredFS und entweder Atmosphäre 0.10.0+, ReiNX oder SXOS."
+        },
+        "support": "Du kannst mich auf Ko-fi unterstützen:",
+        "translations": "Danke an die folgenden Personen für ihre Hilfe beim Übersetzen der App:",
+        "update": "Auf Updates prüfen",
+        "updateHint": "Hinweis: Möglicherweise treten Probleme auf, wenn du 90DNS verwendest. In diesem Fall versuche es einfach erneut."
+    },
+    "update": {
+        "cancel": "Abbrechen",
+        "download": {
+            "dl": "Wird heruntergeladen...",
+            "error": "Datei kann nicht heruntergeladen werden",
+            "success": "Update heruntergeladen!",
+            "successHint": "Die App wird jetzt aktualisiert und geschlossen.",
+            "successHintPage": "Die App wird jetzt aktualisiert und neu gestartet."
+        },
+        "error": {
+            "heading": "Updateprüfung nicht möglich!",
+            "tip": "Überprüfe deine Internetverbindung und/oder versuche es später erneut."
+        },
+        "heading": "Anwendung aktualisieren",
+        "newAvailable": "Version $[v] ist verfügbar!",
+        "update": "Aktualisieren",
+        "upToDate": "Deine App ist auf dem neuesten Stand!",
+        "version": "Version $[v]",
+        "waiting": "Prüfe GitHub auf Updates..."
+    },
+    "userSelect": {
+        "heading": "Benutzer auswählen"
+    },
+    "lean": {
+        "highlight": "Hervorhebung",
+        "noUsers": "Keine Benutzerkonten verfügbar.",
+        "loading": "Spielverlauf wird geladen…",
+        "loadingBody": "Der Verlauf wird im Hintergrund gelesen.",
+        "monthMinimum": "Mindestskala des Monatsdiagramms",
+        "changeUser": "Benutzer wechseln",
+        "adjustTip": "Korrektur, nicht Gesamtzeit • Negative Werte ziehen ab • ZL/ZR halten: 10er-Schritte",
+        "saveError": "Speichern fehlgeschlagen. Bitte SD-Karte prüfen.",
+        "waitLoading": "Bitte warten, bis der Spielverlauf geladen ist.",
+        "removeForwarderQuestion": "Profil-Verknüpfung entfernen?",
+        "removeForwarder": "Verknüpfung entfernen",
+        "forwarderRemoved": "Verknüpfung entfernt. Die ursprüngliche Benutzerseite ist wiederhergestellt.",
+        "forwarderError": "Vorgang fehlgeschlagen. Bitte SD-Karte prüfen.",
+        "installForwarder": "Verknüpfung installieren",
+        "noCfw": "Kein unterstützter CFW-Inhaltsordner gefunden.",
+        "forwarderInstalled": "Verknüpfung installiert. Zum Öffnen das Profilsymbol auswählen.",
+        "readNative": "Konsolenverlauf wird gelesen",
+        "buildIndex": "Verlaufsindex wird erstellt",
+        "readImport": "Importierter Verlauf wird gelesen",
+        "finishIndex": "Verlaufsindex wird abgeschlossen",
+        "ready": "Verlauf bereit",
+        "exportQuestion": "export.json mit den Daten aller Benutzer überschreiben?",
+        "importQuestion": "/switch/NX-Activity-Log/import.json importieren?",
+        "storageError": "Dateivorgang fehlgeschlagen. Bitte SD-Karte prüfen.",
+        "invalidImport": "Ungültige import.json. Der vorhandene Verlauf wurde nicht geändert.",
+        "nativeError": "Der native Spielverlauf konnte nicht gelesen werden.",
+        "importError": "Importierter Verlauf ungültig; der native Verlauf bleibt verfügbar."
+    }
+}

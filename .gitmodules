@@ -1,9 +1,0 @@
-[submodule "Translations"]
-	path = Application/romfs/lang
-	url = https://github.com/zdm65477730/NX-Activity-Log-Translations.git
-[submodule "Application/libs/SimpleIniParser"]
-	path = Application/libs/SimpleIniParser
-	url = https://github.com/zdm65477730/SimpleIniParser.git
-[submodule "Application/libs/json"]
-	path = Application/libs/json
-	url = https://github.com/nlohmann/json.git

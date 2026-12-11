@@ -1,0 +1,387 @@
+{
+    "adjustPlaytime": {
+        "heading": "調整遊戲時長",
+        "picker": {
+            "hour": "小時",
+            "minute": "分鐘",
+            "second": "秒"
+        },
+        "save": "保存"
+    },
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "按首次遊戲時間排序",
+            "leastLaunched": "按最少遊戲啟動次數排序",
+            "leastPlaytime": "按最短遊戲時長排序",
+            "mostLaunched": "按最多遊戲啟動次數排序",
+            "mostPlaytime": "按最長遊戲時長排序",
+            "name": "按遊戲名稱排序",
+            "recentlyPlayed": "按最近遊戲時間排序"
+        }
+    },
+    "common": {
+        "12H": "$[h]$[s]",
+        "activityFor": {
+            "day": "當日動態 $[m] $[d]$[s]",
+            "dayYear": "年日動態 $[y] $[m] $[d]$[s]",
+            "month": "當月動態 $[y] $[m]",
+            "year": "年度動態 $[y]"
+        },
+        "AM": "上午",
+        "am": "上午",
+        "atmosphere": "大氣層",
+        "buttonHint": {
+            "back": "返回",
+            "cancel": "取消",
+            "date": "選擇日期",
+            "exit": "退出",
+            "ok": "確定",
+            "sort": "排序",
+            "view": "更改視圖"
+        },
+        "close": "關閉",
+        "dateFormat": "$[m] $[d]$[s]",
+        "dateFormatYear": "$[y] $[m] $[d]$[s]",
+        "yearSuffix": "年",
+        "dateSuffix": {
+            "nd": "日",
+            "rd": "日",
+            "st": "日",
+            "th": "日"
+        },
+        "datePanel": {
+            "headingDate": "查看日期",
+            "headingMonth": "查看月份",
+            "headingYear": "查看年份",
+            "day": "日",
+            "month": "月",
+            "year": "年"
+        },
+        "default": "系統默認",
+        "delete": "刪除",
+        "disabled": "已禁用",
+        "enabled": "已啟用",
+        "heading": "$[name] 的活動",
+        "lastPlayed": {
+            "future": "未來遊玩",
+            "secs": "上次遊玩於數秒前",
+            "1min": "上次遊玩於 1 分鐘前",
+            "mins": "上次遊玩於 $[m] 分鐘前",
+            "1hr": "上次遊玩於 1 小時前",
+            "hrs": "上次遊玩於 $[h] 小時前",
+            "1day": "上次遊玩於 1 天前",
+            "days": "上次遊玩於 $[d] 天前",
+            "date": "上次遊玩於 $[m] $[d]$[s]",
+            "dateYear": "上次遊玩於 $[y] $[m] $[d]$[s]"
+        },
+        "loading": {
+            "title": "正在加載...",
+            "done": "加載完成！",
+            "failed": "加載失敗！",
+            "finish": "正在完成...",
+            "init": "正在初始化...",
+            "mergeData": "正在合併數據...",
+            "readImport": "正在讀取導入數據...",
+            "readPDM": "正在讀取 PDM 數據..."
+        },
+        "month": {
+            "jan": "1月",
+            "feb": "2月",
+            "mar": "3月",
+            "apr": "4月",
+            "may": "5月",
+            "jun": "6月",
+            "jul": "7月",
+            "aug": "8月",
+            "sep": "9月",
+            "oct": "10月",
+            "nov": "11月",
+            "dec": "12月",
+            "short": {
+                "jan": "1月",
+                "feb": "2月",
+                "mar": "3月",
+                "apr": "4月",
+                "may": "5月",
+                "jun": "6月",
+                "jul": "7月",
+                "aug": "8月",
+                "sep": "9月",
+                "oct": "10月",
+                "nov": "11月",
+                "dec": "12月"
+            }
+        },
+        "off": "關閉",
+        "on": "開啟",
+        "no": "否",
+        "noActivity": "在此期間未記錄遊戲活動。",
+        "playedFor": {
+            "0min": "遊戲時長不足一分鐘",
+            "1min": "遊戲時長 1 分鐘",
+            "mins": "遊戲時長 $[m] 分鐘",
+            "mins1sec": "遊戲時長 $[m] 分鐘 1 秒",
+            "1min1sec": "遊戲時長 1 分鐘 1 秒",
+            "1minSecs": "遊戲時長 1 分鐘 $[s] 秒",
+            "minsSecs": "遊戲時長 $[m] 分鐘 $[s] 秒",
+            "1hr": "遊戲時長 1 小時",
+            "hrs": "遊戲時長 $[h] 小時",
+            "hrs1min": "遊戲時長 $[h] 小時 1 分鐘",
+            "1hr1min": "遊戲時長 1 小時 1 分鐘",
+            "1hrMins": "遊戲時長 1 小時 $[m] 分鐘",
+            "hrsMins": "遊戲時長 $[h] 小時 $[m] 分鐘"
+        },
+        "playtime": {
+            "0sec": "0 秒",
+            "1sec": "1 秒",
+            "secs": "$[s] 秒",
+            "1min": "1 分鐘",
+            "mins": "$[m] 分鐘",
+            "mins1sec": "$[m] 分鐘 1 秒",
+            "1min1sec": "1 分鐘 1 秒",
+            "1minSecs": "1 分鐘 $[s] 秒",
+            "minsSecs": "$[m] 分鐘 $[s] 秒",
+            "1hr": "1 小時",
+            "hrs": "$[h] 小時",
+            "hrs1min": "$[h] 小時 1 分鐘",
+            "1hr1min": "1 小時 1 分鐘",
+            "1hrMins": "1 小時 $[m] 分鐘",
+            "hrsMins": "$[h] 小時 $[m] 分鐘"
+        },
+        "playtimeHours": "遊戲時長（小時）",
+        "playtimeMinutes": "遊戲時長（分鐘）",
+        "PM": "下午",
+        "pm": "下午",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "所有活動",
+            "recentActivity": "近期活動",
+            "settings": "設置"
+        },
+        "sort": {
+            "firstPlayed": "按首次遊戲時間",
+            "heading": "排序遊戲",
+            "leastLaunched": "按最少啟動次數",
+            "leastPlaytime": "按最短遊戲時長",
+            "mostLaunched": "按最多啟動次數",
+            "mostPlaytime": "按最長遊戲時長",
+            "name": "按名稱",
+            "recentlyPlayed": "按最近遊戲時間"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "遊玩 $[t] 次",
+            "once": "遊玩 1 次"
+        },
+        "totalPlaytime": {
+            "heading": "總遊戲時長：",
+            "0sec": "總遊戲時長：0 秒",
+            "0min": "總遊戲時長：0 分鐘",
+            "1min": "總遊戲時長：1 分鐘",
+            "mins": "總遊戲時長：$[m] 分鐘",
+            "mins1sec": "總遊戲時長：$[m] 分鐘 1 秒",
+            "1min1sec": "總遊戲時長：1 分鐘 1 秒",
+            "1minSecs": "總遊戲時長：1 分鐘 $[s] 秒",
+            "minsSecs": "總遊戲時長：$[m] 分鐘 $[s] 秒",
+            "1hr": "總遊戲時長：1 小時",
+            "hrs": "總遊戲時長：$[h] 小時",
+            "hrs1min": "總遊戲時長：$[h] 小時 1 分鐘",
+            "1hr1min": "總遊戲時長：1 小時 1 分鐘",
+            "1hrMins": "總遊戲時長：1 小時 $[m] 分鐘",
+            "hrsMins": "總遊戲時長：$[h] 小時 $[m] 分鐘"
+        },
+        "view": {
+            "day": "按日",
+            "heading": "查看活動",
+            "month": "按月",
+            "year": "按年"
+        },
+        "yes": "是"
+    },
+    "customTheme": {
+        "accent": "強調色",
+        "altBackground": "背景面板",
+        "apply": "應用",
+        "background": "背景",
+        "picker": {
+            "alpha": "透明度",
+            "blue": "藍色",
+            "green": "綠色",
+            "red": "紅色",
+            "tip": "提示：按住 ZL/ZR 可更快地更改數值！"
+        },
+        "heading": "自定義主題",
+        "highlight1": "高亮動畫 1",
+        "highlight2": "高亮動畫 2",
+        "highlightBG": "高亮背景",
+        "image": "使用背景圖片",
+        "imageError": {
+            "body": "找不到圖片或圖片已損壞。請檢查圖片命名/保存是否正確，並放置於 /config/NX-Activity-Log/background.png",
+            "heading": "發生錯誤..."
+        },
+        "imageHint": "將位於 /config/NX-Activity-Log/background.png 的圖片設置為應用程序背景。如果圖片不是 1280x720，將調整大小以適應。",
+        "line": "線條",
+        "mutedLine": "暗淡線條",
+        "mutedText": "暗淡文字",
+        "preset": "從預設加載",
+        "selected": "已選中",
+        "text": "文字"
+    },
+    "details": {
+        "allTime": "所有時間活動",
+        "avgPlaytime": "平均遊戲時長",
+        "break": {
+            "appClosed": "應用程序已關閉",
+            "appLaunched": "應用程序已啟動",
+            "appResumed": "應用程序已恢復",
+            "appSuspended": "應用程序已暫停",
+            "heading": "遊戲會話詳情",
+            "length": "會話時長",
+            "playtime": "總遊戲時長"
+        },
+        "firstPlayed": "首次遊玩",
+        "lastPlayed": "上次遊玩",
+        "playSessions": "遊戲會話",
+        "playtime": "遊戲時長",
+        "popup": {
+            "heading": "遊戲會話代表從遊戲啟動到退出的連續時間。",
+            "msg1": "顯示啟動時間、退出時間、遊戲時長和總體遊戲時長的百分比。",
+            "msg2": "選擇一個會話以查看更詳細的分解。",
+            "msg3": "注意：帶星號的會話在選定日期之前開始和/或之後結束。其遊戲時長已調整以反映當前時間範圍，但其分解將顯示會話的完整持續時間。"
+        },
+        "timesPlayed": {
+            "heading": "遊玩次數",
+            "multiple": "$[t] 次",
+            "once": "1 次"
+        }
+    },
+    "hideTitles": {
+        "heading": "選擇要隱藏的遊戲",
+        "save": "保存",
+        "titleHidden": "個遊戲已隱藏",
+        "titlesHidden": "個遊戲已隱藏"
+    },
+    "recentActivity": {
+        "titleHeading": "遊玩的遊戲"
+    },
+    "settings": {
+        "about": "感謝使用我的應用程序！希望它對您有用！:)",
+        "appearance": {
+            "24H": "使用 24 小時製",
+            "graph": "顯示圖表數值",
+            "graphHint": "切換圖表上每個條形上方的數值是否可見。",
+            "heading": "外觀",
+            "language": "語言",
+            "theme": {
+                "auto": "自動",
+                "custom": "自定義",
+                "dark": "基礎黑色",
+                "heading": "主題",
+                "light": "基礎白色"
+            },
+            "themeEdit": "自定義主題",
+            "themeHint": "要使用的應用程序主題。自動根據您的 Switch 設置選擇黑色/白色。選擇自定義以設置背景圖片和調整顏色。"
+        },
+        "importExport": {
+            "confirmDelete": "確定要刪除所有導入的數據嗎？",
+            "confirmDeleteBody": "此操作無法撤銷。",
+            "deleteImport": "刪除導入的數據",
+            "deleteImportHint": "刪除匯入資料，不影響本機紀錄，變更立即生效。",
+            "deleteSuccessful": "已成功刪除導入的數據。",
+            "export": "將遊戲數據導出為 JSON",
+            "exporting": "正在導出數據...",
+            "exportHint": "將所有用戶的遊戲數據導出到 /switch/NX-Activity-Log/export.json 的 JSON 文件中。如果該文件已存在，將被覆蓋。",
+            "exportSuccessful": "已成功導出遊戲數據。",
+            "import": "從 JSON 導入遊戲數據",
+            "importing": "正在導入數據...",
+            "importHint": "從/switch/NX-Activity-Log/import.json匯入，取代先前匯入的資料。依使用者名稱配對，變更立即生效。",
+            "importSuccessful": "已成功導入遊戲數據。",
+            "heading": "導入/導出",
+            "noImportFile": "在所需位置找不到 import.json。"
+        },
+        "launch": {
+            "heading": "啟動選項",
+            "screen": "默認屏幕",
+            "screenHint": "啟動/選擇用戶後要顯示的屏幕。",
+            "sort": "默認排序方法",
+            "sortHint": "啟動時用於「所有活動」的排序方法。",
+            "view": "默認視圖類型",
+            "viewHint": "啟動時要查看的活動期間。"
+        },
+        "other": {
+            "adjust": "調整遊戲時長",
+            "adjustHint": "為所選用戶單獨調整每個遊戲的遊戲時長。",
+            "heading": "其他選項",
+            "hide": "隱藏遊戲",
+            "hideHint": "選擇要在 NX-Activity-Log 中隱藏的遊戲。",
+            "replace": "替換用戶頁面",
+            "replaceBox": {
+                "error": "發生錯誤：",
+                "errorMsg1": "在此預期位置未找到此應用程序的 .nro 文件：",
+                "errorMsg2": "此功能要求 .nro 文件位於此位置。",
+                "errorMsg3": "請移動/重命名任何文件和文件夾，然後重試。",
+                "success": "安裝成功！",
+                "successMsg1": "檢測到以下 CFW 並已啟用此功能：",
+                "successMsg2": "注意：此功能不使用系統模塊，如果您遇到任何錯誤，請在應用程序中禁用此功能或刪除",
+                "successMsg3": "<cfw 內容文件夾>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "用此應用程序替換用戶頁面。需要 LayeredFS 和 Atmosphere 0.10.0+、ReiNX 或 SXOS。"
+        },
+        "support": "您可以在 Ko-fi 上支持我：",
+        "translations": "感謝以下人員幫助翻譯應用程序：",
+        "update": "檢查更新",
+        "updateHint": "注意：如果您使用 90DNS，可能會遇到問題。如果是這種情況，請稍後重試。"
+    },
+    "update": {
+        "cancel": "取消",
+        "download": {
+            "dl": "正在下載...",
+            "error": "無法下載文件",
+            "success": "更新已下載！",
+            "successHint": "應用程序現在將更新並關閉。",
+            "successHintPage": "應用程序現在將更新並重新啟動。"
+        },
+        "error": {
+            "heading": "無法檢查更新！",
+            "tip": "請檢查您的網絡連接和/或稍後重試。"
+        },
+        "heading": "更新應用程序",
+        "newAvailable": "版本 $[v] 可用！",
+        "update": "更新",
+        "upToDate": "您的應用程序已是最新版本！",
+        "version": "版本 $[v]",
+        "waiting": "正在檢查 GitHub 上的更新..."
+    },
+    "userSelect": {
+        "heading": "選擇用戶"
+    },
+    "lean": {
+        "highlight": "醒目提示",
+        "noUsers": "沒有可用的使用者帳號。",
+        "loading": "正在載入遊玩紀錄…",
+        "loadingBody": "正在背景讀取紀錄。",
+        "monthMinimum": "月度圖表最小刻度",
+        "changeUser": "切換使用者",
+        "adjustTip": "調整值，並非總時長 • 負數表示減去 • 按住ZL/ZR：每次10",
+        "saveError": "無法儲存變更，請檢查SD卡。",
+        "waitLoading": "請等待遊玩紀錄載入完成。",
+        "removeForwarderQuestion": "移除使用者頭像入口？",
+        "removeForwarder": "移除入口",
+        "forwarderRemoved": "入口已移除，原使用者頁面已還原。",
+        "forwarderError": "入口操作失敗，請檢查SD卡。",
+        "installForwarder": "安裝入口",
+        "noCfw": "找不到支援的CFW內容資料夾。",
+        "forwarderInstalled": "入口已安裝，選擇使用者頭像即可開啟應用程式。",
+        "readNative": "正在讀取本機紀錄",
+        "buildIndex": "正在建立紀錄索引",
+        "readImport": "正在讀取匯入紀錄",
+        "finishIndex": "正在完成紀錄索引",
+        "ready": "紀錄已就緒",
+        "exportQuestion": "以所有使用者的資料覆寫export.json？",
+        "importQuestion": "匯入/switch/NX-Activity-Log/import.json？",
+        "storageError": "檔案操作失敗，請檢查SD卡。",
+        "invalidImport": "import.json無效，現有紀錄未變更。",
+        "nativeError": "無法讀取本機遊玩紀錄。",
+        "importError": "匯入紀錄無效，本機紀錄仍可使用。"
+    }
+}

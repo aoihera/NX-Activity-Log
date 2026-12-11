@@ -1,0 +1,387 @@
+{
+    "adjustPlaytime": {
+        "heading": "플레이타임 조절",
+        "picker": {
+            "hour": "시간",
+            "minute": "분",
+            "second": "초"
+        },
+        "save": "저장"
+    },
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "처음 플레이한날 순서",
+            "leastLaunched": "적게 열린 순서",
+            "leastPlaytime": "적게 플레이한 순서",
+            "mostLaunched": "많이 열린 순서",
+            "mostPlaytime": "오래한 순서",
+            "name": "이름 순서",
+            "recentlyPlayed": "최근 플레이한 순서"
+        }
+    },
+    "common": {
+        "12H": "$[h]$[s]",
+        "activityFor": {
+            "day": "$[m] $[d]$[s]의 활동",
+            "dayYear": "$[m] $[d]$[s], $[y]의 활동",
+            "month": "$[m] $[y]의 활동",
+            "year": "$[y]의 활동"
+        },
+        "AM": "오전",
+        "am": "오전",
+        "atmosphere": "Atmosphere",
+        "buttonHint": {
+            "back": "뒤로가기",
+            "cancel": "취소",
+            "date": "날짜 선택",
+            "exit": "종료",
+            "ok": "확인",
+            "sort": "정렬",
+            "view": "보기 변경"
+        },
+        "close": "닫기",
+        "dateFormat": "$[m] $[d]$[s]",
+        "dateFormatYear": "$[m] $[d]$[s], $[y]",
+        "yearSuffix": "",
+        "dateSuffix": {
+            "nd": "",
+            "rd": "",
+            "st": "",
+            "th": ""
+        },
+        "datePanel": {
+            "headingDate": "날짜 보기",
+            "headingMonth": "월 보기",
+            "headingYear": "년 보기",
+            "day": "일",
+            "month": "월",
+            "year": "년"
+        },
+        "default": "시스템 기본값",
+        "delete": "삭제",
+        "disabled": "비활성화됨",
+        "enabled": "활성화됨",
+        "heading": "$[name]의 활동",
+        "lastPlayed": {
+            "future": "미래에 플레이됨",
+            "secs": "몇 초 전에 마지막으로 플레이됨",
+            "1min": "1분 전에 마지막으로 플레이됨",
+            "mins": "$[m]분 전에 마지막으로 플레이됨",
+            "1hr": "1시간 전에 마지막으로 플레이됨",
+            "hrs": "$[h]시간 전에 마지막으로 플레이됨",
+            "1day": "1일 전에 마지막으로 플레이됨",
+            "days": "$[d]일 전에 마지막으로 플레이됨",
+            "date": "$[m] $[d]$[s]에 마지막으로 플레이됨",
+            "dateYear": "$[m] $[d]$[s], $[y]에 마지막으로 플레이됨"
+        },
+        "loading": {
+            "title": "불러오는 중...",
+            "done": "불러오기 완료!",
+            "failed": "불러오기 실패!",
+            "finish": "마무리 중...",
+            "init": "초기화 중...",
+            "mergeData": "데이터 병합 중...",
+            "readImport": "가져온 데이터 읽는 중...",
+            "readPDM": "PDM 데이터 읽는 중..."
+        },
+        "month": {
+            "jan": "1월",
+            "feb": "2월",
+            "mar": "3월",
+            "apr": "4월",
+            "may": "5월",
+            "jun": "6월",
+            "jul": "7월",
+            "aug": "8월",
+            "sep": "9월",
+            "oct": "10월",
+            "nov": "11월",
+            "dec": "12월",
+            "short": {
+                "jan": "1월",
+                "feb": "2월",
+                "mar": "3월",
+                "apr": "4월",
+                "may": "5월",
+                "jun": "6월",
+                "jul": "7월",
+                "aug": "8월",
+                "sep": "9월",
+                "oct": "10월",
+                "nov": "11월",
+                "dec": "12월"
+            }
+        },
+        "off": "끄기",
+        "on": "켜기",
+        "no": "아니요",
+        "noActivity": "이 기간 동안 플레이 활동이 기록되지 않았습니다.",
+        "playedFor": {
+            "0min": "1분 미만 플레이됨",
+            "1min": "1분 플레이됨",
+            "mins": "$[m]분 플레이됨",
+            "mins1sec": "$[m]분 1초 플레이됨",
+            "1min1sec": "1분 1초 플레이됨",
+            "1minSecs": "1분 $[s]초 플레이됨",
+            "minsSecs": "$[m]분 $[s]초 플레이됨",
+            "1hr": "1시간 플레이됨",
+            "hrs": "$[h]시간 플레이됨",
+            "hrs1min": "$[h]시간 1분 플레이됨",
+            "1hr1min": "1시간 1분 플레이됨",
+            "1hrMins": "1시간 $[m]분 플레이됨",
+            "hrsMins": "$[h]시간 $[m]분 플레이됨"
+        },
+        "playtime": {
+            "0sec": "0초",
+            "1sec": "1초",
+            "secs": "$[s]초",
+            "1min": "1분",
+            "mins": "$[m]분",
+            "mins1sec": "$[m]분 1초",
+            "1min1sec": "1분 1초",
+            "1minSecs": "1분 $[s]초",
+            "minsSecs": "$[m]분 $[s]초",
+            "1hr": "1시간",
+            "hrs": "$[h]시간",
+            "hrs1min": "$[h]시간 1분",
+            "1hr1min": "1시간 1분",
+            "1hrMins": "1시간 $[m]분",
+            "hrsMins": "$[h]시간 $[m]분"
+        },
+        "playtimeHours": "플레이타임 (시간 단위)",
+        "playtimeMinutes": "플레이타임 (분 단위)",
+        "PM": "오후",
+        "pm": "오후",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "모든 활동",
+            "recentActivity": "최근 활동",
+            "settings": "설정"
+        },
+        "sort": {
+            "firstPlayed": "처음 플레이한날 순서",
+            "heading": "제목 정렬",
+            "leastLaunched": "적게 열린 순서",
+            "leastPlaytime": "적게 플레이한 순서",
+            "mostLaunched": "많이 열린 순서",
+            "mostPlaytime": "오래한 순서",
+            "name": "이름 순서",
+            "recentlyPlayed": "최근 플레이한 순서"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "$[t]회 플레이됨",
+            "once": "1회 플레이됨"
+        },
+        "totalPlaytime": {
+            "heading": "전체 플레이타임:",
+            "0sec": "전체 플레이타임: 0초",
+            "0min": "전체 플레이타임: 0분",
+            "1min": "전체 플레이타임: 1분",
+            "mins": "전체 플레이타임: $[m]분",
+            "mins1sec": "전체 플레이타임: $[m]분 1초",
+            "1min1sec": "전체 플레이타임: 1분 1초",
+            "1minSecs": "전체 플레이타임: 1분 $[s]초",
+            "minsSecs": "전체 플레이타임: $[m]분 $[s]초",
+            "1hr": "전체 플레이타임: 1시간",
+            "hrs": "전체 플레이타임: $[h]시간",
+            "hrs1min": "전체 플레이타임: $[h]시간 1분",
+            "1hr1min": "전체 플레이타임: 1시간 1분",
+            "1hrMins": "전체 플레이타임: 1시간 $[m]분",
+            "hrsMins": "전체 플레이타임: $[h]시간 $[m]분"
+        },
+        "view": {
+            "day": "1일 단위",
+            "heading": "단위 변경",
+            "month": "1달 단위",
+            "year": "1년 단위"
+        },
+        "yes": "예"
+    },
+    "customTheme": {
+        "accent": "강조 색상",
+        "altBackground": "배경 패널",
+        "apply": "적용",
+        "background": "배경",
+        "picker": {
+            "alpha": "알파",
+            "blue": "파랑",
+            "green": "녹색",
+            "red": "빨강",
+            "tip": "팁: ZL/ZR을 길게 눌러 값을 더 빠르게 변경하세요!"
+        },
+        "heading": "테마 사용자 지정",
+        "highlight1": "하이라이트 애니메이션 1",
+        "highlight2": "하이라이트 애니메이션 2",
+        "highlightBG": "하이라이트 배경",
+        "image": "배경 이미지 사용",
+        "imageError": {
+            "body": "이미지를 찾을 수 없거나 손상되었습니다. /config/NX-Activity-Log/background.png에 올바르게 저장되어 있는지 확인해 주세요",
+            "heading": "오류가 발생했습니다..."
+        },
+        "imageHint": "/config/NX-Activity-Log/background.png에 위치한 이미지를 애플리케이션의 배경으로 설정합니다. 이미지가 1280x720이 아닌 경우 맞게 크기가 조정됩니다.",
+        "line": "선",
+        "mutedLine": "어두운 선",
+        "mutedText": "어두운 텍스트",
+        "preset": "프리셋에서 불러오기",
+        "selected": "선택됨",
+        "text": "텍스트"
+    },
+    "details": {
+        "allTime": "전체 시간 활동",
+        "avgPlaytime": "평균 플레이타임",
+        "break": {
+            "appClosed": "애플리케이션 종료됨",
+            "appLaunched": "애플리케이션 실행됨",
+            "appResumed": "애플리케이션 재개됨",
+            "appSuspended": "애플리케이션 일시정지됨",
+            "heading": "플레이 세션 상세 정보",
+            "length": "세션 길이",
+            "playtime": "전체 플레이타임"
+        },
+        "firstPlayed": "처음 플레이됨",
+        "lastPlayed": "마지막 플레이됨",
+        "playSessions": "플레이 세션",
+        "playtime": "플레이타임",
+        "popup": {
+            "heading": "플레이 세션은 게임이 실행되고 연속적으로 종료되는 사이의 시간을 나타냅니다.",
+            "msg1": "실행 시간, 종료 시간, 플레이타임 및 전체 플레이타임의 비율이 표시됩니다.",
+            "msg2": "더 자세한 분석을 보려면 세션을 선택하세요.",
+            "msg3": "참고: 별표가 있는 세션은 선택한 날짜 이전에 시작 및/또는 이후에 종료됩니다. 해당 플레이타임은 현재 시간 범위를 반영하도록 조정되었지만 분석에는 세션의 전체 기간이 표시됩니다."
+        },
+        "timesPlayed": {
+            "heading": "플레이 횟수",
+            "multiple": "$[t]회",
+            "once": "1회"
+        }
+    },
+    "hideTitles": {
+        "heading": "숨길 제목 선택",
+        "save": "저장",
+        "titleHidden": "제목 숨겨짐",
+        "titlesHidden": "제목 숨겨짐"
+    },
+    "recentActivity": {
+        "titleHeading": "플레이한 제목"
+    },
+    "settings": {
+        "about": "내 앱을 사용해 주셔서 감사합니다! 유용했기를 바랍니다! :)",
+        "appearance": {
+            "24H": "24시간 형식 사용",
+            "graph": "그래프 값 표시",
+            "graphHint": "그래프의 각 막대 위에 값이 표시되는지 여부를 전환합니다.",
+            "heading": "외관",
+            "language": "언어",
+            "theme": {
+                "auto": "자동",
+                "custom": "사용자 지정",
+                "dark": "기본 검정",
+                "heading": "테마",
+                "light": "기본 흰색"
+            },
+            "themeEdit": "테마 사용자 지정",
+            "themeHint": "애플리케이션에 사용할 테마입니다. 자동은 Switch 설정에 따라 검정/흰색을 선택합니다. 사용자 지정을 선택하여 배경 이미지를 설정하고 색상을 조정할 수 있습니다."
+        },
+        "importExport": {
+            "confirmDelete": "가져온 모든 데이터를 삭제하시겠습니까?",
+            "confirmDeleteBody": "이 작업은 취소할 수 없습니다.",
+            "deleteImport": "가져온 데이터 삭제",
+            "deleteImportHint": "가져온 데이터를 삭제합니다. 본체 기록은 유지하며 즉시 적용됩니다.",
+            "deleteSuccessful": "가져온 데이터가 성공적으로 삭제되었습니다.",
+            "export": "플레이 데이터를 JSON으로 내보내기",
+            "exporting": "데이터 내보내는 중...",
+            "exportHint": "모든 사용자의 플레이 데이터를 /switch/NX-Activity-Log/export.json의 JSON으로 내보냅니다. 파일이 이미 존재하는 경우 덮어씁니다.",
+            "exportSuccessful": "플레이 데이터가 성공적으로 내보내졌습니다.",
+            "import": "JSON에서 플레이 데이터 가져오기",
+            "importing": "데이터 가져오는 중...",
+            "importHint": "/switch/NX-Activity-Log/import.json을 가져와 이전 데이터를 대체합니다. 이름이 같은 사용자에 연결하며 즉시 적용됩니다.",
+            "importSuccessful": "플레이 데이터가 성공적으로 가져와졌습니다.",
+            "heading": "가져오기/내보내기",
+            "noImportFile": "필요한 위치에서 import.json을 찾을 수 없습니다."
+        },
+        "launch": {
+            "heading": "실행 옵션",
+            "screen": "기본 화면",
+            "screenHint": "실행 시/사용자 선택 후 표시할 화면입니다.",
+            "sort": "기본 정렬 방법",
+            "sortHint": "실행 시 '모든 활동'에 사용할 정렬 방법입니다.",
+            "view": "기본 보기 유형",
+            "viewHint": "실행 시 볼 활동 기간입니다."
+        },
+        "other": {
+            "adjust": "플레이타임 조절",
+            "adjustHint": "선택한 사용자에 대해 각 제목의 플레이타임을 개별적으로 조정합니다.",
+            "heading": "기타 옵션",
+            "hide": "제목 숨기기",
+            "hideHint": "NX-Activity-Log 내에서 숨길 제목을 선택합니다.",
+            "replace": "사용자 페이지 대체",
+            "replaceBox": {
+                "error": "오류가 발생했습니다:",
+                "errorMsg1": "이 애플리케이션의 .nro가 예상 위치에서 발견되지 않았습니다:",
+                "errorMsg2": "이 기능을 사용하려면 .nro가 해당 위치에 있어야 합니다.",
+                "errorMsg3": "모든 파일과 폴더를 이동/이름 변경한 다음 다시 시도해 주세요.",
+                "success": "설치 성공!",
+                "successMsg1": "다음 CFW가 감지되었으며 이 기능이 활성화되어 있습니다:",
+                "successMsg2": "참고: 이 기능은 sysmodule을 사용하지 않으므로 오류가 발생하면 앱에서 이 기능을 비활성화하거나 삭제하세요",
+                "successMsg3": "<cfw 콘텐츠 폴더>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "사용자 페이지를 이 앱으로 대체합니다. LayeredFS와 Atmosphere 0.10.0+, ReiNX 또는 SXOS가 필요합니다."
+        },
+        "support": "Ko-fi에서 저를 지원할 수 있습니다:",
+        "translations": "앱 번역에 도움을 주신 다음 분들께 감사드립니다:",
+        "update": "업데이트 확인",
+        "updateHint": "참고: 90DNS를 사용하는 경우 문제가 발생할 수 있습니다. 그런 경우 나중에 다시 시도해 주세요."
+    },
+    "update": {
+        "cancel": "취소",
+        "download": {
+            "dl": "다운로드 중...",
+            "error": "파일을 다운로드할 수 없습니다",
+            "success": "업데이트 다운로드됨!",
+            "successHint": "앱이 지금 업데이트되고 종료됩니다.",
+            "successHintPage": "앱이 지금 업데이트되고 다시 시작됩니다."
+        },
+        "error": {
+            "heading": "업데이트를 확인할 수 없습니다!",
+            "tip": "인터넷 연결을 확인하고/또는 나중에 다시 시도해 주세요."
+        },
+        "heading": "애플리케이션 업데이트",
+        "newAvailable": "버전 $[v]을(를) 사용할 수 있습니다!",
+        "update": "업데이트",
+        "upToDate": "앱이 최신 버전입니다!",
+        "version": "버전 $[v]",
+        "waiting": "GitHub에서 업데이트 확인 중..."
+    },
+    "userSelect": {
+        "heading": "사용자 선택"
+    },
+    "lean": {
+        "highlight": "강조",
+        "noUsers": "사용 가능한 사용자 계정이 없습니다.",
+        "loading": "플레이 기록 불러오는 중…",
+        "loadingBody": "백그라운드에서 기록을 읽고 있습니다.",
+        "monthMinimum": "월간 그래프 최소 눈금",
+        "changeUser": "사용자 변경",
+        "adjustTip": "총합이 아닌 조정값 • 음수는 차감 • ZL/ZR 길게: 10씩 변경",
+        "saveError": "저장하지 못했습니다. SD 카드를 확인하세요.",
+        "waitLoading": "플레이 기록 로딩이 끝날 때까지 기다려 주세요.",
+        "removeForwarderQuestion": "프로필 아이콘 바로가기를 제거할까요?",
+        "removeForwarder": "바로가기 제거",
+        "forwarderRemoved": "바로가기를 제거했습니다. 원래 사용자 페이지가 복원되었습니다.",
+        "forwarderError": "바로가기 작업에 실패했습니다. SD 카드를 확인하세요.",
+        "installForwarder": "바로가기 설치",
+        "noCfw": "지원되는 CFW 콘텐츠 폴더를 찾지 못했습니다.",
+        "forwarderInstalled": "설치했습니다. 프로필 아이콘을 선택하여 앱을 여세요.",
+        "readNative": "본체 기록 읽는 중",
+        "buildIndex": "기록 색인 만드는 중",
+        "readImport": "가져온 기록 읽는 중",
+        "finishIndex": "기록 색인 마무리 중",
+        "ready": "기록 준비 완료",
+        "exportQuestion": "모든 사용자의 데이터로 export.json을 덮어쓸까요?",
+        "importQuestion": "/switch/NX-Activity-Log/import.json을 가져올까요?",
+        "storageError": "파일 작업에 실패했습니다. SD 카드를 확인하세요.",
+        "invalidImport": "잘못된 import.json입니다. 기존 기록은 변경되지 않았습니다.",
+        "nativeError": "본체의 플레이 기록을 읽지 못했습니다.",
+        "importError": "가져온 기록이 잘못되었습니다. 본체 기록은 사용할 수 있습니다."
+    }
+}
