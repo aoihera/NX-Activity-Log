@@ -1,6 +1,6 @@
-# NX Activity Log Lean — 0.1.12 experimental
+# NX Activity Log Lean
 
-A built, ground-up activity-log application for Nintendo Switch homebrew, based on the behavior and layout of the supplied NX-Activity-Log codebase.
+A built, ground-up activity-log application for Nintendo Switch homebrew, based on the behavior and layout of the NX-Activity-Log codebase.
 
 ## Credits
 
