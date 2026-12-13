@@ -20,7 +20,7 @@
         }
     },
     "common": {
-        "12H": "$[時間]$[秒]",
+        "12H": "$[s]$[h]時",
         "activityFor": {
             "day": "$[m] $[d]$[s]の活動",
             "dayYear": "$[m] $[d]$[s], $[y]の活動",
@@ -346,10 +346,10 @@
             "tip": "インターネット接続を確認し、後でもう一度お試しください。"
         },
         "heading": "アプリケーションを更新",
-        "newAvailable": "バージョン$vが利用可能です！",
+        "newAvailable": "バージョン$[v]が利用可能です！",
         "update": "更新",
         "upToDate": "アプリは最新です！",
-        "version": "バージョン$v",
+        "version": "バージョン$[v]",
         "waiting": "GitHubでアップデートを確認中..."
     },
     "userSelect": {
@@ -360,7 +360,7 @@
         "noUsers": "利用できるユーザーがいません。",
         "loading": "プレイ履歴を読み込み中…",
         "loadingBody": "履歴をバックグラウンドで読み込んでいます。",
-        "monthMinimum": "月間グラフの最小目盛り",
+        "monthMinimum": "月間・年間グラフの最小値",
         "changeUser": "ユーザーを変更",
         "adjustTip": "合計ではなく補正値 • 負の値は減算 • ZL/ZR長押しで10ずつ変更",
         "saveError": "保存できません。SDカードを確認してください。",
@@ -382,6 +382,25 @@
         "storageError": "ファイル操作に失敗しました。SDカードを確認してください。",
         "invalidImport": "import.jsonが無効です。既存の履歴は変更されていません。",
         "nativeError": "本体のプレイ履歴を読み込めませんでした。",
-        "importError": "インポート履歴が無効です。本体の履歴は利用できます。"
+        "importError": "インポート履歴が無効です。本体の履歴は利用できます。",
+        "withoutUser": "未割り当て",
+        "combinedActivity": "合計",
+        "switchView": "ユーザー切り替え",
+        "includeUserless": "未割り当ての記録を含める",
+        "includeUserlessHint": "このユーザーの表示にのみ適用します。未割り当ての記録（NSPフォワーダーなど）を合計や日別の記録に追加しますが、所有者やエクスポートは変更しません。",
+        "userlessIncluded": "未割り当ての記録を含む",
+        "noDatedActivity": "この期間には日付付きのプレイ記録がありません",
+        "osSessionsUnavailable": "OSの集計値には個別のプレイセッション情報がありません",
+        "osTotalsUnavailable": "一部のOS集計値を取得できないため、利用可能な履歴を表示しています",
+        "readOnlyExport": "このアクティビティは読み取り専用です。現在のインポート・エクスポート形式では、未割り当てのセッションやOSの集計値を扱えません。これらの機能を使うには、ユーザープロフィールを選択してください。",
+        "readOnlyAdjust": "このアクティビティのプレイ時間は調整できません。調整するには、ユーザープロフィールを選択してください。",
+        "scroll": "スクロール",
+        "adjustmentValue": "調整値：$[value] 秒",
+        "hidden": "非表示",
+        "visible": "表示",
+        "prepareImport": "インポートの準備中",
+        "mergeImport": "セッションの照合と統合中",
+        "saveImport": "インポートした履歴をSDカードに保存中",
+        "finishImport": "インポートの完了処理中"
     }
 }

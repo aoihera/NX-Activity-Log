@@ -21,9 +21,9 @@ DATA        :=
 INCLUDES    := src third_party
 ROMFS       := romfs
 ICON        := icon.jpg
-APP_TITLE   := NX Activity Log Lean
+APP_TITLE   := NX Activity Log
 APP_AUTHOR  := NX Activity Log Lean
-APP_VERSION := 1.0.0
+APP_VERSION := 1.1.0
 
 ARCH     := -march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE
 CFLAGS   := -g -Wall -O2 -ffunction-sections -fdata-sections $(ARCH) $(DEFINES)
