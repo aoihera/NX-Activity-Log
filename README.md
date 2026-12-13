@@ -1,6 +1,6 @@
 # NX Activity Log Lean
 
-A built, ground-up activity-log application for Nintendo Switch homebrew, based on the behavior and layout of the NX-Activity-Log codebase.
+Ground-up re-write of NX-Activity-Log, same behaviour and layout, same features and look, designed to be leaner and faster, especially when dealing with large amounts of playdata.
 
 ## Credits
 
