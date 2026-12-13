@@ -1,6 +1,6 @@
 # NX Activity Log Lean
 
-Ground-up rewrite of [NX-Activity-Log]([url](https://github.com/zdm65477730/NX-Activity-Log)), same behaviour and layout, same features and look, designed to be leaner and faster, especially when dealing with large amounts of playdata.
+Ground-up rewrite of [NX-Activity-Log](https://github.com/zdm65477730/NX-Activity-Log), same behaviour and layout, same features and look, designed to be leaner and faster, especially when dealing with large amounts of playdata.
 
 <img width="1280" height="720" alt="2026121319360800-CCFA659F4857F96DDA29AFEDB2E166E6 (1)" src="https://github.com/user-attachments/assets/cdcedd88-099c-45bb-928f-9a27b095f288" />
 <img width="1280" height="720" alt="2026121319364500-CCFA659F4857F96DDA29AFEDB2E166E6" src="https://github.com/user-attachments/assets/597e7f0b-234e-4b89-9e7f-045a06da2939" />
